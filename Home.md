@@ -3,14 +3,15 @@
 <p>A java game developed for programming fundamental project</p>
 </div>
 
-**The tutorial that used in this project**
+**The tutorial that using in this project**
 
 - [Java Programming: Let's Build a Game By..RealtutsGML](https://www.youtube.com/playlist?list=PLWms45O3n--6TvZmtFHaCWRZwEqnz2MHa)
 
 ## Changelog
 
-- v0-alpha1 
-  - [FILE](https://github.com/phritnakgate/PhewPhew/releases/tag/v0-alpha1)
+**Pre-Release**
+- [v0-alpha1](https://github.com/phritnakgate/PhewPhew/releases/tag/v0-alpha1)
+
 
 ## Controls
 
