@@ -9,7 +9,8 @@
 
 ## Changelog
 
-- v0-alpha1
+- v0-alpha1 
+  - [FILE](https://github.com/phritnakgate/PhewPhew/releases/tag/v0-alpha1)
 
 ## Controls
 
