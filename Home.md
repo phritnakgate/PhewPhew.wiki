@@ -11,6 +11,7 @@
 
 **Pre-Release**
 - [v0-alpha1](https://github.com/phritnakgate/PhewPhew/releases/tag/v0-alpha1)
+- [v0-alpha2](https://github.com/phritnakgate/PhewPhew/releases/tag/v0-alpha2)
 
 
 ## Controls
